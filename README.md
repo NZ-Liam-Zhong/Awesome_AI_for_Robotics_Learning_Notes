@@ -5,6 +5,7 @@ As ChatGPT and RT2 appears, many researchers start to do reseaches about AI for 
 (Image by Grok)
    
 ## 🤔Main Challenges🤔 
+- [EmbodiedCN](https://embodiedcn.com/) - Free, source-verified directory of 628 humanoid robot models, 250 manufacturers, 826 configurations, spec comparisons, and developer SDK resources (also in [French — Entropy Robot](https://entropyrobot.com/) and [Spanish — LookForBot](https://lookforbot.com/)).
 1. Accuracy (Algorithm)  
 2. Generality (Multi-task)
 3. Inference speed  
